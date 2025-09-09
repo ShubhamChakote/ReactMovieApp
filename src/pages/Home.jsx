@@ -32,10 +32,10 @@ function Home() {
                     value={searchQuery}
                     onChange={(e)=> setSearchQuery(e.target.value)} // used to update the state based on input
                 />
-                <button type="submit" className="search-btn">Search</button>
+                <button type="submit" className="search-button">Search</button>
             </form>
 
-            <div className="movie-grid">
+            <div className="movies-grid">
                 {movies.map((movie) => (
                     <MovieCard movie={movie} key={movie.id} />
                 ))}
